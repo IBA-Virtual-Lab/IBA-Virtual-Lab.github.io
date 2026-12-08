@@ -1,0 +1,138 @@
+{
+  "lab.description": {
+    "text": "Uma simulação 3D interativa de procedimentos laboratoriais de hemostasia: PT-INR, APTT e fibrinogênio.",
+    "status": "machine"
+  },
+  "common.sections": {
+    "text": "Páginas",
+    "status": "machine"
+  },
+  "common.tabLab": {
+    "text": "Laboratório virtual",
+    "status": "machine"
+  },
+  "common.tabAbout": {
+    "text": "Sobre",
+    "status": "machine"
+  },
+  "common.language": {
+    "text": "Idioma",
+    "status": "machine"
+  },
+  "lab.frameTitle": {
+    "text": "Simulation Learning Lab: simulação 3D interativa",
+    "status": "machine"
+  },
+  "about.pageTitle": {
+    "text": "Sobre · Simulation Learning Lab",
+    "status": "machine"
+  },
+  "about.description": {
+    "text": "Sobre o Simulation Learning Lab: uma simulação 3D interativa de procedimentos laboratoriais de hemostasia, desenvolvida na NTNU em Ålesund, Noruega.",
+    "status": "machine"
+  },
+  "about.heading": {
+    "text": "Sobre o laboratório",
+    "status": "machine"
+  },
+  "about.machineNote": {
+    "text": "Esta tradução foi feita automaticamente e ainda não foi revisada por uma pessoa; pode conter erros.",
+    "status": "machine"
+  },
+  "about.lead": {
+    "text": "O Simulation Learning Lab é uma simulação 3D interativa de procedimentos laboratoriais de hemostasia. Os estudantes praticam três testes de coagulação em plasma de paciente, um passo de cada vez, antes de trabalhar no laboratório real: tempo de protrombina (PT-INR), tempo de tromboplastina parcial ativada (APTT) e fibrinogênio. Cada teste é realizado com automação parcial em um analisador de hemostasia Stago STart 4. Os procedimentos são semelhantes, mas diferem em aspectos importantes, como a escolha do reagente.",
+    "status": "machine"
+  },
+  "about.screenshotAlt": {
+    "text": "A bancada do laboratório virtual com pipetas, reagentes, estante de amostras e o analisador STart 4, com a lista numerada de passos à esquerda.",
+    "status": "machine"
+  },
+  "about.screenshotCaption": {
+    "text": "O experimento de PT-INR. Os passos numerados à esquerda mostram em que ponto do procedimento você está.",
+    "status": "machine"
+  },
+  "about.usingHeading": {
+    "text": "Como usar o laboratório",
+    "status": "machine"
+  },
+  "about.using1": {
+    "text": "Escolha um teste para iniciá-lo. <em lang=\"en\">Lab Directions</em> explica o passo do procedimento; <em lang=\"en\">Gameplay Directions</em> explica o que fazer na tela.",
+    "status": "machine"
+  },
+  "about.using2": {
+    "text": "Aponte para os objetos para ver seus nomes e clique neles para executar o passo.",
+    "status": "machine"
+  },
+  "about.using3": {
+    "text": "Use as setas na parte inferior da tela para avançar e voltar, ou escolha um passo na lista à esquerda. Enquanto a animação de um passo está em andamento, as setas ficam ocultas até que ela termine.",
+    "status": "machine"
+  },
+  "about.using4": {
+    "text": "O <strong>X</strong> no canto superior direito encerra o teste.",
+    "status": "machine"
+  },
+  "about.gameLanguage": {
+    "text": "Por enquanto, a simulação em si está disponível apenas em inglês.",
+    "status": "machine"
+  },
+  "about.browsers": {
+    "text": "O laboratório roda em um navegador de computador atualizado (Chrome, Edge, Firefox ou Safari) e funciona melhor com mouse. Na primeira visita, a simulação é baixada, o que pode levar um minuto em uma conexão lenta; nas visitas seguintes, ela é carregada do cache do navegador.",
+    "status": "machine"
+  },
+  "about.projectHeading": {
+    "text": "Projeto",
+    "status": "machine"
+  },
+  "about.project": {
+    "text": "O laboratório é desenvolvido no <a href=\"https://www.ntnu.edu/iba\">Departamento de Ciências Biológicas de Ålesund (IBA)</a> da <a href=\"https://www.ntnu.edu/\">NTNU</a> (Universidade Norueguesa de Ciência e Tecnologia), em Ålesund, Noruega, como parte do projeto Digital Twin Lab. O projeto desenvolve novos métodos para o ensino de ciências biomédicas laboratoriais fora da sala de aula, e de aquicultura entre diferentes localidades geográficas, com base em laboratórios gêmeos digitais. Este primeiro módulo ensina a análise de hemostasia no analisador Stago STart 4. <br> <br> O projeto é financiado no âmbito do <a href=\"https://www.ntnu.edu/iba/studies/utforsk\" lang=\"en\">Digital Twin Lab (DTLab) for International Biomedical Laboratory Science Education</a> (site em inglês), um projeto de parceria UTFORSK financiado pela Diretoria Norueguesa de Ensino Superior e Competências (HK-dir), sob o número de concessão <a href=\"https://nva.sikt.no/projects/2573021\">UTF-2021/10156</a> (2023–2026). O projeto é sediado pela NTNU, em parceria com a Universidade de Nankai (Tianjin, China), a Universidade Federal do Paraná (Brasil) e a Universidade de New Hampshire (Durham, EUA).",
+    "status": "machine"
+  },
+  "about.publicationsHeading": {
+    "text": "Publicações",
+    "status": "machine"
+  },
+  "about.resourcesHeading": {
+    "text": "Recursos adicionais",
+    "status": "machine"
+  },
+  "about.resourcesNotice": {
+    "text": "Estes vídeos mostram exemplos de procedimentos reais de experimentos de hemostasia em um analisador Stago STart. Os vídeos não foram produzidos pelos desenvolvedores deste laboratório nem pertencem a eles.",
+    "status": "machine"
+  },
+  "about.video1Title": {
+    "text": "PT-INR ved bruk av Stago Start koagulometer (vídeo do YouTube)",
+    "status": "machine"
+  },
+  "about.video1Caption": {
+    "text": "<a href=\"https://www.youtube.com/watch?v=ImNa60sa2TQ\" lang=\"no\">PT-INR ved bruk av Stago Start koagulometer</a> (PT-INR com o coagulômetro Stago Start; em norueguês), do canal <a href=\"https://www.youtube.com/@bioingenirutdanningenhvl7317\" lang=\"no\">Bioingeniørutdanningen HVL</a> no YouTube.",
+    "status": "machine"
+  },
+  "about.video2Title": {
+    "text": "PT Test (vídeo do YouTube)",
+    "status": "machine"
+  },
+  "about.video2Caption": {
+    "text": "<a href=\"https://www.youtube.com/watch?v=0jeUOBfRCXM\" lang=\"en\">PT Test</a>, do canal <a href=\"https://www.youtube.com/@nicmltinstructionalvideos6968\" lang=\"en\">NIC MLT Instructional Videos</a> no YouTube (em inglês).",
+    "status": "machine"
+  },
+  "about.video3Title": {
+    "text": "Stago APTT Test (vídeo do YouTube)",
+    "status": "machine"
+  },
+  "about.video3Caption": {
+    "text": "<a href=\"https://www.youtube.com/watch?v=0TOeej3Be2M\" lang=\"en\">Stago APTT Test</a>, do canal <a href=\"https://www.youtube.com/@nicmltinstructionalvideos6968\" lang=\"en\">NIC MLT Instructional Videos</a> no YouTube (em inglês).",
+    "status": "machine"
+  },
+  "about.contactHeading": {
+    "text": "Dúvidas e problemas",
+    "status": "machine"
+  },
+  "about.contact": {
+    "text": "Tem dúvidas ou encontrou um problema? Registre-o em <a href=\"https://github.com/IBA-Virtual-Lab\">https://github.com/IBA-Virtual-Lab</a> (em inglês).",
+    "status": "machine"
+  },
+  "common.footer": {
+    "text": "© 2026 Departamento de Ciências Biológicas de Ålesund (IBA), NTNU · Código-fonte licenciado sob a <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">GNU GPL v3</a>",
+    "status": "machine"
+  }
+}

@@ -1,0 +1,7 @@
+[
+  { "code": "en", "name": "English" },
+  { "code": "nn", "name": "Norsk nynorsk" },
+  { "code": "nb", "name": "Norsk bokmål" },
+  { "code": "pt-BR", "name": "Português (Brasil)" },
+  { "code": "zh-Hans", "name": "中文（简体）" }
+]

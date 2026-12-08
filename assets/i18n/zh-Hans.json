@@ -1,0 +1,138 @@
+{
+  "lab.description": {
+    "text": "止血检验实验流程的交互式三维模拟：PT-INR、APTT 和纤维蛋白原。",
+    "status": "machine"
+  },
+  "common.sections": {
+    "text": "页面",
+    "status": "machine"
+  },
+  "common.tabLab": {
+    "text": "虚拟实验室",
+    "status": "machine"
+  },
+  "common.tabAbout": {
+    "text": "关于",
+    "status": "machine"
+  },
+  "common.language": {
+    "text": "语言",
+    "status": "machine"
+  },
+  "lab.frameTitle": {
+    "text": "Simulation Learning Lab：交互式三维模拟",
+    "status": "machine"
+  },
+  "about.pageTitle": {
+    "text": "关于 · Simulation Learning Lab",
+    "status": "machine"
+  },
+  "about.description": {
+    "text": "关于 Simulation Learning Lab：由挪威科技大学（NTNU）奥勒松校区开发的止血检验实验流程交互式三维模拟。",
+    "status": "machine"
+  },
+  "about.heading": {
+    "text": "关于本实验室",
+    "status": "machine"
+  },
+  "about.machineNote": {
+    "text": "本译文由机器翻译生成，尚未经过人工审校，可能存在错误。",
+    "status": "machine"
+  },
+  "about.lead": {
+    "text": "Simulation Learning Lab 是一个止血检验实验流程的交互式三维模拟。学生在进入真实实验室之前，可以逐步练习对患者血浆进行的三项凝血检测：凝血酶原时间（PT-INR）、活化部分凝血活酶时间（APTT）和纤维蛋白原。每项检测都在 Stago STart 4 凝血分析仪上以半自动方式进行。这些流程彼此相似，但在一些重要方面有所不同，例如试剂的选择。",
+    "status": "machine"
+  },
+  "about.screenshotAlt": {
+    "text": "虚拟实验台，上面有移液器、试剂、样品架和 STart 4 分析仪，左侧为编号的步骤列表。",
+    "status": "machine"
+  },
+  "about.screenshotCaption": {
+    "text": "PT-INR 实验。左侧的编号步骤显示您在流程中所处的位置。",
+    "status": "machine"
+  },
+  "about.usingHeading": {
+    "text": "使用方法",
+    "status": "machine"
+  },
+  "about.using1": {
+    "text": "选择一项检测即可开始。<em lang=\"en\">Lab Directions</em> 说明该步骤的实验操作；<em lang=\"en\">Gameplay Directions</em> 说明在屏幕上需要做什么。",
+    "status": "machine"
+  },
+  "about.using2": {
+    "text": "将鼠标指向物体可查看其名称，点击物体即可执行该步骤。",
+    "status": "machine"
+  },
+  "about.using3": {
+    "text": "使用屏幕底部的箭头前进或后退，也可以从左侧列表中选择步骤。某一步骤的动画播放期间，箭头会隐藏，直到动画结束。",
+    "status": "machine"
+  },
+  "about.using4": {
+    "text": "右上角的 <strong>X</strong> 用于退出当前检测。",
+    "status": "machine"
+  },
+  "about.gameLanguage": {
+    "text": "模拟程序本身目前仅提供英文版。",
+    "status": "machine"
+  },
+  "about.browsers": {
+    "text": "本实验室可在最新版的电脑浏览器（Chrome、Edge、Firefox 或 Safari）中运行，使用鼠标操作效果最佳。首次访问时需要下载模拟程序，网速较慢时可能需要一分钟左右；之后的访问将从浏览器缓存中加载。",
+    "status": "machine"
+  },
+  "about.projectHeading": {
+    "text": "项目",
+    "status": "machine"
+  },
+  "about.project": {
+    "text": "本实验室由<a href=\"https://www.ntnu.edu/\">挪威科技大学（NTNU）</a>奥勒松校区的<a href=\"https://www.ntnu.edu/iba\">奥勒松生物科学系（IBA）</a>开发，是 Digital Twin Lab（数字孪生实验室）项目的一部分。该项目以数字孪生实验室为基础，开发在课堂之外开展医学检验教学、以及跨地域开展水产养殖教学的新方法。第一个模块讲授在 Stago STart 4 分析仪上进行的止血检验。<br> <br>本项目作为 <a href=\"https://www.ntnu.edu/iba/studies/utforsk\" lang=\"en\">Digital Twin Lab (DTLab) for International Biomedical Laboratory Science Education</a>（英文网站）的一部分获得资助。这是一个 UTFORSK 合作项目，由挪威高等教育与技能局（HK-dir）资助，资助编号为 <a href=\"https://nva.sikt.no/projects/2573021\">UTF-2021/10156</a>（2023–2026 年）。项目由挪威科技大学（NTNU）主持，合作伙伴包括南开大学（中国天津）、巴拉那联邦大学（巴西）和新罕布什尔大学（美国达勒姆）。",
+    "status": "machine"
+  },
+  "about.publicationsHeading": {
+    "text": "发表论文",
+    "status": "machine"
+  },
+  "about.resourcesHeading": {
+    "text": "更多资源",
+    "status": "machine"
+  },
+  "about.resourcesNotice": {
+    "text": "以下视频展示了在 Stago STart 分析仪上进行止血检验实验的真实操作示例。这些视频并非由本实验室的开发者制作，也不归其所有。",
+    "status": "machine"
+  },
+  "about.video1Title": {
+    "text": "PT-INR ved bruk av Stago Start koagulometer（YouTube 视频）",
+    "status": "machine"
+  },
+  "about.video1Caption": {
+    "text": "<a href=\"https://www.youtube.com/watch?v=ImNa60sa2TQ\" lang=\"no\">PT-INR ved bruk av Stago Start koagulometer</a>（使用 Stago Start 凝血仪检测 PT-INR；挪威语），来自 YouTube 频道 <a href=\"https://www.youtube.com/@bioingenirutdanningenhvl7317\" lang=\"no\">Bioingeniørutdanningen HVL</a>。",
+    "status": "machine"
+  },
+  "about.video2Title": {
+    "text": "PT Test（YouTube 视频）",
+    "status": "machine"
+  },
+  "about.video2Caption": {
+    "text": "<a href=\"https://www.youtube.com/watch?v=0jeUOBfRCXM\" lang=\"en\">PT Test</a>，来自 YouTube 频道 <a href=\"https://www.youtube.com/@nicmltinstructionalvideos6968\" lang=\"en\">NIC MLT Instructional Videos</a>（英语）。",
+    "status": "machine"
+  },
+  "about.video3Title": {
+    "text": "Stago APTT Test（YouTube 视频）",
+    "status": "machine"
+  },
+  "about.video3Caption": {
+    "text": "<a href=\"https://www.youtube.com/watch?v=0TOeej3Be2M\" lang=\"en\">Stago APTT Test</a>，来自 YouTube 频道 <a href=\"https://www.youtube.com/@nicmltinstructionalvideos6968\" lang=\"en\">NIC MLT Instructional Videos</a>（英语）。",
+    "status": "machine"
+  },
+  "about.contactHeading": {
+    "text": "问题与反馈",
+    "status": "machine"
+  },
+  "about.contact": {
+    "text": "有疑问或发现了问题？请在 <a href=\"https://github.com/IBA-Virtual-Lab\">https://github.com/IBA-Virtual-Lab</a> 提交 issue（英文）。",
+    "status": "machine"
+  },
+  "common.footer": {
+    "text": "© 2026 挪威科技大学（NTNU）奥勒松生物科学系（IBA） · 源代码采用 <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">GNU GPL v3</a> 许可",
+    "status": "machine"
+  }
+}

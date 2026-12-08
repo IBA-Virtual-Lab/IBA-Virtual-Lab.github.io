@@ -1,0 +1,138 @@
+{
+  "lab.description": {
+    "text": "En interaktiv 3D-simulering av laboratorieprosedyrer for hemostase: PT-INR, APTT og fibrinogen.",
+    "status": "reviewed"
+  },
+  "common.sections": {
+    "text": "Sider",
+    "status": "reviewed"
+  },
+  "common.tabLab": {
+    "text": "Virtuell lab",
+    "status": "reviewed"
+  },
+  "common.tabAbout": {
+    "text": "Om",
+    "status": "reviewed"
+  },
+  "common.language": {
+    "text": "Språk",
+    "status": "reviewed"
+  },
+  "lab.frameTitle": {
+    "text": "Simulation Learning Lab: interaktiv 3D-simulering",
+    "status": "reviewed"
+  },
+  "about.pageTitle": {
+    "text": "Om laben · Simulation Learning Lab",
+    "status": "reviewed"
+  },
+  "about.description": {
+    "text": "Om Simulation Learning Lab: en interaktiv 3D-simulering av laboratorieprosedyrer for hemostase, utviklet ved NTNU i Ålesund.",
+    "status": "reviewed"
+  },
+  "about.heading": {
+    "text": "Om laben",
+    "status": "reviewed"
+  },
+  "about.machineNote": {
+    "text": "Denne oversettelsen er laget maskinelt og er ennå ikke kontrollert av et menneske, så den kan inneholde feil.",
+    "status": "machine"
+  },
+  "about.lead": {
+    "text": "Simulation Learning Lab er en interaktiv 3D-simulering av laboratorieprosedyrer for hemostase. Studentene øver på tre koagulasjonsanalyser av pasientplasma, ett steg om gangen, før de arbeider i det virkelige laboratoriet: protrombintid (PT-INR), aktivert partiell tromboplastintid (APTT) og fibrinogen. Hver analyse kjøres delvis automatisert på en Stago STart 4-hemostaseanalysator. Prosedyrene ligner hverandre, men skiller seg på viktige punkter, for eksempel i valg av reagens.",
+    "status": "reviewed"
+  },
+  "about.screenshotAlt": {
+    "text": "Den virtuelle laboratoriebenken med pipetter, reagenser, prøvestativ og STart 4-analysatoren, med den nummererte steglisten til venstre.",
+    "status": "reviewed"
+  },
+  "about.screenshotCaption": {
+    "text": "PT-INR-forsøket. De nummererte stegene til venstre viser hvor du er i prosedyren.",
+    "status": "reviewed"
+  },
+  "about.usingHeading": {
+    "text": "Slik bruker du laben",
+    "status": "reviewed"
+  },
+  "about.using1": {
+    "text": "Velg en analyse for å starte den. <em lang=\"en\">Lab Directions</em> forklarer steget i prosedyren; <em lang=\"en\">Gameplay Directions</em> forklarer hva du skal gjøre på skjermen.",
+    "status": "reviewed"
+  },
+  "about.using2": {
+    "text": "Pek på objekter for å se navnene deres, og klikk på dem for å utføre steget.",
+    "status": "reviewed"
+  },
+  "about.using3": {
+    "text": "Bruk pilene nederst på skjermen for å gå frem og tilbake, eller velg et steg fra listen til venstre. Mens animasjonen i et steg spilles av, er pilene skjult til animasjonen er ferdig.",
+    "status": "reviewed"
+  },
+  "about.using4": {
+    "text": "<strong>X</strong> øverst i høyre hjørne avslutter analysen.",
+    "status": "reviewed"
+  },
+  "about.gameLanguage": {
+    "text": "Selve simuleringen er foreløpig bare på engelsk.",
+    "status": "reviewed"
+  },
+  "about.browsers": {
+    "text": "Laben kjører i en oppdatert nettleser på datamaskin (Chrome, Edge, Firefox eller Safari) og fungerer best med mus. Første gang lastes simuleringen ned, og det kan ta et minutt på en treg tilkobling; senere besøk laster den fra nettleserens hurtigbuffer.",
+    "status": "reviewed"
+  },
+  "about.projectHeading": {
+    "text": "Prosjekt",
+    "status": "machine"
+  },
+  "about.project": {
+    "text": "Laben er utviklet ved <a href=\"https://www.ntnu.no/iba\">Institutt for biologiske fag Ålesund (IBA)</a> ved <a href=\"https://www.ntnu.no/\">NTNU</a> i Ålesund, som en del av prosjektet Digital Twin Lab. Prosjektet utvikler nye metoder for undervisning i bioingeniørfag utenfor klasserommet, og i akvakultur på tvers av geografiske steder, basert på digitale tvillinglaboratorier. Denne første modulen underviser i hemostaseanalyse på analysatoren Stago STart 4. <br> <br> Prosjektet er finansiert som en del av <a href=\"https://www.ntnu.edu/iba/studies/utforsk\" lang=\"en\">Digital Twin Lab (DTLab) for International Biomedical Laboratory Science Education</a> (nettside på engelsk), et UTFORSK-partnerskapsprosjekt finansiert av Direktoratet for høgare utdanning og kompetanse (HK-dir) med tilskudd <a href=\"https://nva.sikt.no/projects/2573021\">UTF-2021/10156</a> (2023–2026). NTNU er vertsinstitusjon for prosjektet, som gjennomføres i partnerskap med Nankai University (Tianjin, Kina), Federal University of Paraná (Brasil) og University of New Hampshire (Durham, USA).",
+    "status": "machine"
+  },
+  "about.publicationsHeading": {
+    "text": "Publikasjoner",
+    "status": "reviewed"
+  },
+  "about.resourcesHeading": {
+    "text": "Flere ressurser",
+    "status": "reviewed"
+  },
+  "about.resourcesNotice": {
+    "text": "Disse videoene viser eksempler på virkelige prosedyrer for hemostaseforsøk på en Stago STart-analysator. Utviklerne av denne laben har ikke laget videoene og eier dem ikke.",
+    "status": "machine"
+  },
+  "about.video1Title": {
+    "text": "PT-INR ved bruk av Stago Start koagulometer (YouTube-video)",
+    "status": "reviewed"
+  },
+  "about.video1Caption": {
+    "text": "<a href=\"https://www.youtube.com/watch?v=ImNa60sa2TQ\" lang=\"no\">PT-INR ved bruk av Stago Start koagulometer</a>, av <a href=\"https://www.youtube.com/@bioingenirutdanningenhvl7317\" lang=\"no\">Bioingeniørutdanningen HVL</a> på YouTube.",
+    "status": "reviewed"
+  },
+  "about.video2Title": {
+    "text": "PT Test (YouTube-video)",
+    "status": "reviewed"
+  },
+  "about.video2Caption": {
+    "text": "<a href=\"https://www.youtube.com/watch?v=0jeUOBfRCXM\" lang=\"en\">PT Test</a>, av <a href=\"https://www.youtube.com/@nicmltinstructionalvideos6968\" lang=\"en\">NIC MLT Instructional Videos</a> på YouTube (på engelsk).",
+    "status": "reviewed"
+  },
+  "about.video3Title": {
+    "text": "Stago APTT Test (YouTube-video)",
+    "status": "reviewed"
+  },
+  "about.video3Caption": {
+    "text": "<a href=\"https://www.youtube.com/watch?v=0TOeej3Be2M\" lang=\"en\">Stago APTT Test</a>, av <a href=\"https://www.youtube.com/@nicmltinstructionalvideos6968\" lang=\"en\">NIC MLT Instructional Videos</a> på YouTube (på engelsk).",
+    "status": "reviewed"
+  },
+  "about.contactHeading": {
+    "text": "Spørsmål og problemer",
+    "status": "reviewed"
+  },
+  "about.contact": {
+    "text": "Har du spørsmål, eller har du funnet et problem? Meld fra på <a href=\"https://github.com/IBA-Virtual-Lab\">https://github.com/IBA-Virtual-Lab</a> (på engelsk).",
+    "status": "reviewed"
+  },
+  "common.footer": {
+    "text": "© 2026 Institutt for biologiske fag Ålesund (IBA), NTNU · Kildekoden er lisensiert under <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">GNU GPL v3</a>",
+    "status": "reviewed"
+  }
+}
