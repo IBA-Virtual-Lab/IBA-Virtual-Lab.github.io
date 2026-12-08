@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Simulation Learning Lab</title>
+  <meta name="description" content="About the Simulation Learning Lab: an interactive 3D simulation of hemostasis laboratory procedures, developed at NTNU in Ålesund.">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="page-about">
+  <header class="site-header">
+    <div class="brand">
+      <img class="brand-icon" src="assets/icon.png" alt="" width="28" height="28">
+      <div class="brand-text">
+        <p class="brand-title"><a href="index.html">Simulation Learning Lab</a></p>
+        <p class="brand-sub">Hemostasis: PT-INR, APTT and fibrinogen</p>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Sections">
+      <a class="tab" href="index.html">Virtual Lab</a>
+      <a class="tab" href="about.html" aria-current="page">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="prose">
+      <h1>About the lab</h1>
+      <p class="lead">
+        The Simulation Learning Lab is an interactive 3D simulation of hemostasis laboratory procedures.
+        Students practise three coagulation tests on patient plasma, one step at a time, before working in the real laboratory:
+        prothrombin time (PT-INR), activated partial thromboplastin time (APTT) and fibrinogen.
+        Each test is run with partial automation on a Stago STart 4 hemostasis analyzer. The procedures are similar
+        but differ in important ways, such as the choice of reagent.
+      </p>
+
+      <figure>
+        <img src="assets/lab-screenshot.jpg" alt="The virtual lab bench with pipettes, reagents, sample rack and the STart 4 analyzer, with the numbered step list on the left."
+             width="1280" height="720" loading="lazy">
+        <figcaption>The PT-INR experiment. The numbered steps on the left show where you are in the procedure.</figcaption>
+      </figure>
+
+      <h3 id="using-the-lab">Using the lab</h3>
+      <ul>
+        <li>Choose a test to start it. <em>Lab Directions</em> explains the procedure step; <em>Gameplay Directions</em> explains what to do on screen.</li>
+        <li>Point at objects to see their names, and click them to carry out the step.</li>
+        <li>Use the arrows at the bottom of the screen to move forward and back, or choose a step from the list on the left.
+          While a step's animation is playing, the arrows are hidden until it finishes.</li>
+        <li>The <strong>X</strong> in the top-right corner leaves the test.</li>
+      </ul>
+      <p>
+        The lab runs in a current desktop browser (Chrome, Edge, Firefox or Safari) and works best with a mouse.
+        The first visit downloads the simulation, which can take a minute on a slow connection; later visits load from the browser's cache.
+      </p>
+
+      <h3 id="department">Department</h3>
+      <p>
+        The lab is developed at the <a href="https://www.ntnu.edu/iba">Department of Biological Sciences Ålesund (IBA)</a>
+        at <a href="https://www.ntnu.edu/">NTNU</a> in Ålesund, as part of the Digital Twin Lab project.
+        The project develops new methods for teaching biomedical laboratory science outside the classroom,
+        and aquaculture across geographic locations, based on digital twin labs.
+        This first module teaches hemostasis analysis on the Stago STart 4 analyzer.
+      </p>
+
+      <h3 id="funding">Funding</h3>
+      <p>
+        The lab is part of <a href="https://www.ntnu.edu/iba/studies/utforsk">Digital Twin Lab (DTLab) for International Biomedical
+        Laboratory Science Education</a>, an UTFORSK partnership project funded by the Norwegian Directorate for Higher Education
+        and Skills (HK-dir) under grant <a href="https://nva.sikt.no/projects/2573021">UTF-2021/10156</a> (2023–2026).
+        The project is hosted by NTNU in partnership with Nankai University (Tianjin, China), the Federal University of Paraná (Brazil)
+        and the University of New Hampshire (Durham, USA).
+      </p>
+
+      <h3 id="publications">Publications</h3>
+      <ol class="refs">
+        <li>R. Primeau, P. Han, G. Li and Y. Cao,
+          “Iterative improvement of a virtual laboratory for biomedical training,” in
+          <cite>2025 IEEE 12th International Conference on E-Learning in Industrial Electronics (ICELIE)</cite>,
+          Madrid, Spain, Oct. 2025, pp. 1–6.
+          doi: <a href="https://doi.org/10.1109/ICELIE64733.2025.11244760">10.1109/ICELIE64733.2025.11244760</a></li>
+        <li>P. Han, G. Li, S. R. Thattavelil Sunilkumar and Y. Cao,
+          “A virtual learning platform for biomedical laboratory scientists using Unity3D,” in
+          <cite>2023 11th International Conference on Control, Mechatronics and Automation (ICCMA)</cite>,
+          Grimstad, Norway, Nov. 2023, pp. 320–325.
+          doi: <a href="https://doi.org/10.1109/ICCMA59762.2023.10374813">10.1109/ICCMA59762.2023.10374813</a></li>
+      </ol>
+
+      <h3 id="resources">Additional resources</h3>
+      <p>
+        These videos show the real procedures on a Stago STart analyzer. <strong>They are not made or owned by the developers of
+        this lab:</strong> each belongs to the channel named below it, and all rights remain with its owner.
+        They are shown with YouTube's embedded player, and listing them here does not imply that their owners endorse this lab.
+      </p>
+      <figure class="media">
+        <iframe src="https://www.youtube-nocookie.com/embed/ImNa60sa2TQ" title="PT-INR ved bruk av Stago Start koagulometer (YouTube video)" loading="lazy"
+                allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <figcaption>
+          <a href="https://www.youtube.com/watch?v=ImNa60sa2TQ">PT-INR ved bruk av Stago Start koagulometer</a>
+          (PT-INR using the Stago Start coagulometer; in Norwegian), by
+          <a href="https://www.youtube.com/@bioingenirutdanningenhvl7317">Bioingeniørutdanningen HVL</a> on YouTube.
+        </figcaption>
+      </figure>
+      <figure class="media">
+        <iframe src="https://www.youtube-nocookie.com/embed/0jeUOBfRCXM" title="PT Test (YouTube video)" loading="lazy"
+                allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <figcaption>
+          <a href="https://www.youtube.com/watch?v=0jeUOBfRCXM">PT Test</a>, by
+          <a href="https://www.youtube.com/@nicmltinstructionalvideos6968">NIC MLT Instructional Videos</a> on YouTube.
+        </figcaption>
+      </figure>
+      <figure class="media">
+        <iframe src="https://www.youtube-nocookie.com/embed/0TOeej3Be2M" title="Stago APTT Test (YouTube video)" loading="lazy"
+                allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <figcaption>
+          <a href="https://www.youtube.com/watch?v=0TOeej3Be2M">Stago APTT Test</a>, by
+          <a href="https://www.youtube.com/@nicmltinstructionalvideos6968">NIC MLT Instructional Videos</a> on YouTube.
+        </figcaption>
+      </figure>
+
+      <h3 id="contact">Questions and issues</h3>
+      <p>
+        Questions, or found a problem? Log issues at <a href="https://github.com/IBA-Virtual-Lab">https://github.com/IBA-Virtual-Lab</a>.
+      </p>
+
+      <!-- Documents: put the files in assets/docs/ and list them here.
+      <h3 id="documents">Documents</h3>
+      <ul class="docs">
+        <li><a href="assets/docs/lab-guide.pdf">Lab guide</a> <span class="meta">PDF, 1.2 MB</span></li>
+      </ul>
+      -->
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Department of Biological Sciences Ålesund (IBA), NTNU · Source code licensed under the <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL v3</a></p>
+  </footer>
+</body>
+</html>

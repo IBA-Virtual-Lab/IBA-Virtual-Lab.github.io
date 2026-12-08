@@ -1,0 +1,127 @@
+/* Simulation Learning Lab site: two plain pages (index.html, about.html). No framework, no script. */
+
+:root {
+  --ink: #1b2430;
+  --ink-soft: #4a5565;
+  --line: #d9dee5;
+  --paper: #ffffff;
+  --paper-soft: #f4f6f8;
+  --brand: #14212f;          /* header */
+  --brand-ink: #ffffff;
+  --accent: #19b5d8;         /* matches the simulation's cyan UI */
+  --link: #0b5c8a;
+  --stage: #231f20;          /* the simulation's own background */
+  --focus: #ffbf47;
+  --gap: clamp(4px, 0.5vw, 8px);
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: var(--font); color: var(--ink); line-height: 1.55; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* ---- Header: one compact line (title left, tabs right); wraps on narrow screens ---- */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 0 2rem;
+  padding: 0 clamp(0.75rem, 2vw, 1.5rem);
+  background: var(--brand);
+  color: var(--brand-ink);
+  border-bottom: 1px solid #000;
+}
+.brand { display: flex; align-items: center; gap: 0.65rem; padding: 0.5rem 0; min-width: 0; }
+.brand-icon { display: block; flex: none; width: 28px; height: 28px; }
+.brand-text { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 0.85rem; min-width: 0; }
+.brand-title { margin: 0; font-size: 1.2rem; font-weight: 650; line-height: 1.25; letter-spacing: 0.01em; }
+.brand-title a { color: inherit; text-decoration: none; }
+.brand-sub { margin: 0; font-size: 0.875rem; color: #b8c4d2; line-height: 1.25; padding-left: 0.85rem; border-left: 1px solid #3a4a5c; }
+
+.tabs { display: flex; gap: 0.25rem; align-self: flex-end; }
+.tab {
+  display: block;
+  padding: 0.65rem 1.1rem 0.55rem;
+  color: #d5dde7;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-bottom: 3px solid transparent;
+  border-radius: 4px 4px 0 0;
+}
+.tab:hover { color: var(--brand-ink); background: rgba(255, 255, 255, 0.06); }
+.tab[aria-current="page"] { color: var(--brand-ink); border-bottom-color: var(--accent); }
+.tab:focus-visible { outline-offset: -3px; }
+
+@media (max-width: 52rem) { .brand-sub { display: none; } }
+@media (max-width: 40rem) { .tab { padding: 0.55rem 0.9rem 0.5rem; } }
+
+/* ---- Virtual Lab page: exactly one viewport tall, never scrolls ---- */
+.page-lab {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--stage);
+}
+.page-lab .site-header { flex: none; }
+/* The stage fills the rest of the viewport; the game is the largest 16:9 box that fits inside it. */
+.stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  container-type: size;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lab-frame {
+  display: block;
+  border: 0;
+  background: var(--stage);
+  width: calc(100% - 2 * var(--gap));
+  height: calc(100% - 2 * var(--gap));
+}
+@supports (width: 1cqw) {
+  .lab-frame {
+    width: min(100cqw - 2 * var(--gap), (100cqh - 2 * var(--gap)) * 16 / 9);
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* ---- About page: ordinary scrolling document ---- */
+.page-about { background: var(--paper-soft); min-height: 100vh; display: flex; flex-direction: column; }
+.page-about main { flex: 1 0 auto; }
+.prose {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 2.75rem) clamp(1rem, 4vw, 2rem) 2.5rem;
+}
+.prose h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.75rem; }
+.prose h3 { font-size: 1.2rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.prose p, .prose ul, .prose ol { margin: 0 0 1rem; }
+.prose li { margin-bottom: 0.35rem; }
+.lead { font-size: 1.1rem; }
+.prose a { color: var(--link); text-underline-offset: 0.15em; }
+.prose a:hover { text-decoration-thickness: 2px; }
+
+figure { margin: 1.5rem 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); background: var(--stage); }
+figcaption { font-size: 0.9rem; color: var(--ink-soft); margin-top: 0.5rem; }
+.media iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; background: #000; }
+.refs { padding-left: 1.5rem; }
+.docs .meta { color: var(--ink-soft); font-size: 0.85rem; margin-left: 0.35rem; }
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  padding: 1rem clamp(1rem, 4vw, 2rem);
+  text-align: center;
+}
+.site-footer p { margin: 0; }
+.site-footer a { color: var(--link); }
