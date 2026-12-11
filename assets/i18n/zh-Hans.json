@@ -1,34 +1,26 @@
 {
-  "lab.description": {
-    "text": "面向医学检验教学的交互式三维虚拟实验室：在浏览器中使用 Stago STart 4 分析仪练习 PT-INR、APTT 和纤维蛋白原凝血检测。",
+  "about.pageTitle": {
+    "text": "Simulation Learning Lab：虚拟止血检验实验室",
+    "status": "machine"
+  },
+  "about.description": {
+    "text": "三维虚拟实验室，供医学检验专业学生在 Stago STart 4 分析仪上练习止血检验（PT-INR、APTT、纤维蛋白原）。由挪威科技大学（NTNU）奥勒松校区开发。",
     "status": "machine"
   },
   "common.sections": {
     "text": "页面",
     "status": "machine"
   },
-  "common.tabLab": {
-    "text": "虚拟实验室",
-    "status": "machine"
-  },
   "common.tabAbout": {
     "text": "关于",
     "status": "machine"
   },
+  "common.tabLab": {
+    "text": "虚拟实验室",
+    "status": "machine"
+  },
   "common.language": {
     "text": "语言",
-    "status": "machine"
-  },
-  "lab.frameTitle": {
-    "text": "Simulation Learning Lab：交互式三维模拟",
-    "status": "machine"
-  },
-  "about.pageTitle": {
-    "text": "关于 · Simulation Learning Lab",
-    "status": "machine"
-  },
-  "about.description": {
-    "text": "关于 Simulation Learning Lab：挪威科技大学（NTNU）奥勒松校区开发的虚拟止血检验实验室。介绍使用方法、Digital Twin Lab 项目、发表论文和视频。",
     "status": "machine"
   },
   "about.heading": {
@@ -41,6 +33,10 @@
   },
   "about.lead": {
     "text": "Simulation Learning Lab 是一个止血检验实验流程的交互式三维模拟。学生在进入真实实验室之前，可以逐步练习对患者血浆进行的三项凝血检测：凝血酶原时间（PT-INR）、活化部分凝血活酶时间（APTT）和纤维蛋白原。每项检测都在 Stago STart 4 凝血分析仪上以半自动方式进行。这些流程彼此相似，但在一些重要方面有所不同，例如试剂的选择。",
+    "status": "machine"
+  },
+  "about.startLab": {
+    "text": "打开虚拟实验室",
     "status": "machine"
   },
   "about.screenshotAlt": {
@@ -133,6 +129,18 @@
   },
   "common.footer": {
     "text": "© 2026 挪威科技大学（NTNU）奥勒松生物科学系（IBA） · 源代码采用 <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">GNU GPL v3</a> 许可",
+    "status": "machine"
+  },
+  "lab.pageTitle": {
+    "text": "虚拟实验室 · Simulation Learning Lab",
+    "status": "machine"
+  },
+  "lab.description": {
+    "text": "面向医学检验教学的交互式三维虚拟实验室：在浏览器中使用 Stago STart 4 分析仪练习 PT-INR、APTT 和纤维蛋白原凝血检测。",
+    "status": "machine"
+  },
+  "lab.frameTitle": {
+    "text": "Simulation Learning Lab：交互式三维模拟",
     "status": "machine"
   }
 }

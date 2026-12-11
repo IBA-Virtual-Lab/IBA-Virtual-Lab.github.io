@@ -1,34 +1,26 @@
 {
-  "lab.description": {
-    "text": "Laboratório virtual 3D interativo de ciências biomédicas: pratique os testes de coagulação PT-INR, APTT e fibrinogênio em um analisador Stago STart 4, no navegador.",
+  "about.pageTitle": {
+    "text": "Simulation Learning Lab: um laboratório virtual de hemostasia",
+    "status": "machine"
+  },
+  "about.description": {
+    "text": "Laboratório virtual 3D onde estudantes de ciências biomédicas praticam testes de hemostasia (PT-INR, APTT, fibrinogênio) em um Stago STart 4. Da NTNU, Ålesund.",
     "status": "machine"
   },
   "common.sections": {
     "text": "Páginas",
     "status": "machine"
   },
-  "common.tabLab": {
-    "text": "Laboratório virtual",
-    "status": "machine"
-  },
   "common.tabAbout": {
     "text": "Sobre",
     "status": "machine"
   },
+  "common.tabLab": {
+    "text": "Laboratório virtual",
+    "status": "machine"
+  },
   "common.language": {
     "text": "Idioma",
-    "status": "machine"
-  },
-  "lab.frameTitle": {
-    "text": "Simulation Learning Lab: simulação 3D interativa",
-    "status": "machine"
-  },
-  "about.pageTitle": {
-    "text": "Sobre · Simulation Learning Lab",
-    "status": "machine"
-  },
-  "about.description": {
-    "text": "Sobre o Simulation Learning Lab, um laboratório virtual de hemostasia da NTNU em Ålesund, Noruega: como usar, o projeto Digital Twin Lab, publicações e vídeos.",
     "status": "machine"
   },
   "about.heading": {
@@ -41,6 +33,10 @@
   },
   "about.lead": {
     "text": "O Simulation Learning Lab é uma simulação 3D interativa de procedimentos laboratoriais de hemostasia. Os estudantes praticam três testes de coagulação em plasma de paciente, um passo de cada vez, antes de trabalhar no laboratório real: tempo de protrombina (PT-INR), tempo de tromboplastina parcial ativada (APTT) e fibrinogênio. Cada teste é realizado com automação parcial em um analisador de hemostasia Stago STart 4. Os procedimentos são semelhantes, mas diferem em aspectos importantes, como a escolha do reagente.",
+    "status": "machine"
+  },
+  "about.startLab": {
+    "text": "Abrir o laboratório virtual",
     "status": "machine"
   },
   "about.screenshotAlt": {
@@ -133,6 +129,18 @@
   },
   "common.footer": {
     "text": "© 2026 Departamento de Ciências Biológicas de Ålesund (IBA), NTNU · Código-fonte licenciado sob a <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">GNU GPL v3</a>",
+    "status": "machine"
+  },
+  "lab.pageTitle": {
+    "text": "Laboratório virtual · Simulation Learning Lab",
+    "status": "machine"
+  },
+  "lab.description": {
+    "text": "Laboratório virtual 3D interativo de ciências biomédicas: pratique os testes de coagulação PT-INR, APTT e fibrinogênio em um analisador Stago STart 4, no navegador.",
+    "status": "machine"
+  },
+  "lab.frameTitle": {
+    "text": "Simulation Learning Lab: simulação 3D interativa",
     "status": "machine"
   }
 }

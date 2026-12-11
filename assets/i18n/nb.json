@@ -1,35 +1,27 @@
 {
-  "lab.description": {
-    "text": "Interaktiv virtuell 3D-lab for bioingeniørfag: øv på koagulasjonsanalysene PT-INR, APTT og fibrinogen på en Stago STart 4-analysator, rett i nettleseren.",
+  "about.pageTitle": {
+    "text": "Simulation Learning Lab: et virtuelt hemostaselaboratorium",
+    "status": "machine"
+  },
+  "about.description": {
+    "text": "Virtuell 3D-lab der bioingeniørstudenter øver på hemostaseanalyser (PT-INR, APTT, fibrinogen) på en Stago STart 4. Fra NTNU i Ålesund.",
     "status": "machine"
   },
   "common.sections": {
     "text": "Sider",
     "status": "reviewed"
   },
-  "common.tabLab": {
-    "text": "Virtuell lab",
-    "status": "reviewed"
-  },
   "common.tabAbout": {
     "text": "Om",
+    "status": "reviewed"
+  },
+  "common.tabLab": {
+    "text": "Virtuell lab",
     "status": "reviewed"
   },
   "common.language": {
     "text": "Språk",
     "status": "reviewed"
-  },
-  "lab.frameTitle": {
-    "text": "Simulation Learning Lab: interaktiv 3D-simulering",
-    "status": "reviewed"
-  },
-  "about.pageTitle": {
-    "text": "Om laben · Simulation Learning Lab",
-    "status": "reviewed"
-  },
-  "about.description": {
-    "text": "Om Simulation Learning Lab, et virtuelt hemostaselaboratorium fra NTNU i Ålesund: slik bruker du det, Digital Twin Lab-prosjektet, publikasjoner og videoer.",
-    "status": "machine"
   },
   "about.heading": {
     "text": "Om laben",
@@ -42,6 +34,10 @@
   "about.lead": {
     "text": "Simulation Learning Lab er en interaktiv 3D-simulering av laboratorieprosedyrer for hemostase. Studentene øver på tre koagulasjonsanalyser av pasientplasma, ett steg om gangen, før de arbeider i det virkelige laboratoriet: protrombintid (PT-INR), aktivert partiell tromboplastintid (APTT) og fibrinogen. Hver analyse kjøres delvis automatisert på en Stago STart 4-hemostaseanalysator. Prosedyrene ligner hverandre, men skiller seg på viktige punkter, for eksempel i valg av reagens.",
     "status": "reviewed"
+  },
+  "about.startLab": {
+    "text": "Åpne den virtuelle laben",
+    "status": "machine"
   },
   "about.screenshotAlt": {
     "text": "Den virtuelle laboratoriebenken med pipetter, reagenser, prøvestativ og STart 4-analysatoren, med den nummererte steglisten til venstre.",
@@ -133,6 +129,18 @@
   },
   "common.footer": {
     "text": "© 2026 Institutt for biologiske fag Ålesund (IBA), NTNU · Kildekoden er lisensiert under <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">GNU GPL v3</a>",
+    "status": "reviewed"
+  },
+  "lab.pageTitle": {
+    "text": "Virtuell lab · Simulation Learning Lab",
+    "status": "machine"
+  },
+  "lab.description": {
+    "text": "Interaktiv virtuell 3D-lab for bioingeniørfag: øv på koagulasjonsanalysene PT-INR, APTT og fibrinogen på en Stago STart 4-analysator, rett i nettleseren.",
+    "status": "machine"
+  },
+  "lab.frameTitle": {
+    "text": "Simulation Learning Lab: interaktiv 3D-simulering",
     "status": "reviewed"
   }
 }

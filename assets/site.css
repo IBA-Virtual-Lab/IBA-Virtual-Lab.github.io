@@ -1,4 +1,4 @@
-/* Simulation Learning Lab site: two plain pages (index.html, about.html). No framework; the only script is i18n.js (languages). */
+/* Simulation Learning Lab site: two plain pages (index.html: About, the home page; lab.html: Virtual Lab). No framework; the only script is i18n.js (languages). */
 
 :root {
   --ink: #1b2430;
@@ -151,6 +151,10 @@ html[lang="en"] .not-en { display: none; }
 .lead { font-size: 1.1rem; }
 .prose a { color: var(--link); text-underline-offset: 0.15em; }
 .prose a:hover { text-decoration-thickness: 2px; }
+/* The home page's link to the Virtual Lab. */
+.cta { margin: 1.25rem 0 0; }
+.prose a.button { display: inline-block; padding: 0.6rem 1.25rem; border-radius: 6px; background: var(--link); color: var(--paper); font-weight: 600; text-decoration: none; }
+.prose a.button:hover { background: var(--brand); }
 
 figure { margin: 1.5rem 0; }
 figure img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); background: var(--stage); }

@@ -32,7 +32,7 @@
   // Links between the site's own pages carry ?lang=, so the language follows even where storage is blocked.
   const links = [];
   for (const a of document.querySelectorAll('a[href]')) {
-    const m = /^((?:index|about)\.html)(#.*)?$/.exec(a.getAttribute('href'));
+    const m = /^((?:index|lab)\.html)(#.*)?$/.exec(a.getAttribute('href'));
     if (m) links.push({ a, page: m[1], hash: m[2] || '' });
   }
 
