@@ -1,7 +1,7 @@
 {
   "lab.description": {
-    "text": "Ei interaktiv 3D-simulering av laboratorieprosedyrar for hemostase: PT-INR, APTT og fibrinogen.",
-    "status": "reviewed"
+    "text": "Interaktiv virtuell 3D-lab for bioingeniørfag: øv på koagulasjonsanalysane PT-INR, APTT og fibrinogen på ein Stago STart 4-analysator, rett i nettlesaren.",
+    "status": "machine"
   },
   "common.sections": {
     "text": "Sider",
@@ -28,8 +28,8 @@
     "status": "reviewed"
   },
   "about.description": {
-    "text": "Om Simulation Learning Lab: ei interaktiv 3D-simulering av laboratorieprosedyrar for hemostase, utvikla ved NTNU i Ålesund.",
-    "status": "reviewed"
+    "text": "Om Simulation Learning Lab, eit virtuelt hemostaselaboratorium frå NTNU i Ålesund: slik brukar du det, Digital Twin Lab-prosjektet, publikasjonar og videoar.",
+    "status": "machine"
   },
   "about.heading": {
     "text": "Om laben",

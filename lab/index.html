@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes">
+    <!-- Keep search engines from listing this page on its own: visitors should arrive at the site's Virtual Lab page, which frames it. -->
+    <meta name="robots" content="noindex">
     <title>Unity Web Player | Simulation Learning Lab</title>
     <style>
       /* The game fills whatever window or frame holds this page, letterboxed to the
@@ -13,7 +15,8 @@
     </style>
   </head>
   <body>
-    <canvas id="unity-canvas" width=1920 height=1080 tabindex="-1"></canvas>
+    <canvas id="unity-canvas" width=1920 height=1080 tabindex="-1" role="img"
+            aria-label="Simulation Learning Lab: interactive 3D lab bench for practising hemostasis tests">Your browser cannot show the Simulation Learning Lab. It needs a current browser with WebGL.</canvas>
     <script src="Build/lab.loader.js"></script>
     <script>
       var canvas = document.querySelector("#unity-canvas");

@@ -1,6 +1,6 @@
 {
   "lab.description": {
-    "text": "止血检验实验流程的交互式三维模拟：PT-INR、APTT 和纤维蛋白原。",
+    "text": "面向医学检验教学的交互式三维虚拟实验室：在浏览器中使用 Stago STart 4 分析仪练习 PT-INR、APTT 和纤维蛋白原凝血检测。",
     "status": "machine"
   },
   "common.sections": {
@@ -28,7 +28,7 @@
     "status": "machine"
   },
   "about.description": {
-    "text": "关于 Simulation Learning Lab：由挪威科技大学（NTNU）奥勒松校区开发的止血检验实验流程交互式三维模拟。",
+    "text": "关于 Simulation Learning Lab：挪威科技大学（NTNU）奥勒松校区开发的虚拟止血检验实验室。介绍使用方法、Digital Twin Lab 项目、发表论文和视频。",
     "status": "machine"
   },
   "about.heading": {
